@@ -41,6 +41,43 @@
 
 // 6
 
+// Console.WriteLine ("Skriv ett tal:");
+
+// string text = Console.ReadLine();
+
+// bool lyckades =int.TryParse(text,out int tal );
+
+// if(lyckades == true);
+// {
+//      Console.WriteLine(tal * 2);
+//  }
+
+// Console.ReadLine();
+
+// 7
+
+// Console.WriteLine("Skriv ett tal:");
+// string text = Console.ReadLine();
+
+// bool lyckades = int.TryParse(text, out int tal);
+
+// if (lyckades == true)
+// {
+//     Console.WriteLine(tal * 2);
+// }
+// else
+// {
+//     Console.WriteLine("det där är inte en siffra!");
+// }
+
+// Console.ReadLine();
+
+
+
+
+
+
+
 
 
 
