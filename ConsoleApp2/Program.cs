@@ -72,9 +72,35 @@
 
 // Console.ReadLine();
 
+//8
+
+// for (int i = 0; i < 5; i++)
+// {
+//     Console.Write("Skriv in ett tal: ");
+//     int tal = int.Parse(Console.ReadLine());
+
+//     if (tal > 5)
+//     {
+//         Console.WriteLine("högre än 5!");
+//     }
+// }
+
+// Console.ReadLine();
+
+//9
 
 
+// Console.WriteLine("Skriv ett heltal:");
 
+
+// while (!int.TryParse(Console.ReadLine(), out int tal))
+// {
+//     Console.WriteLine("Försök igen, skriv ett heltal:");
+// }
+
+// Console.WriteLine("Du skrev in ett giltigt tal!");
+
+// Console.ReadLine();
 
 
 
